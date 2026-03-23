@@ -1,0 +1,12 @@
+.container{
+   display: flex; 
+   background-color: crimson;
+}
+
+
+.box{
+    width: 70px;
+    height: 70px;
+    background-color: blue;
+    margin: 10px;
+}
